@@ -3,9 +3,9 @@
 import numpy as np
 import pandas as pd
 import pytest
-from regime_feature_engine import (
-    compute_log_returns, compute_rolling_volatility,
-    compute_drawdown, build_features, standardize,
+from regime_feature_engine import build_features, standardize
+from regime_feature_engine.features import (
+    compute_log_returns, compute_rolling_volatility, compute_drawdown,
 )
 
 
